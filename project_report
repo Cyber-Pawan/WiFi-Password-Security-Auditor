@@ -1,0 +1,142 @@
+WIFI PASSWORD SECURITY AUDITOR
+
+Internship Project Report
+
+Submitted By
+
+- Name: Pawan
+- Course: BSc Computer Science & Artificial Intelligence
+- Organization: CodTech IT Solutions
+- Duration: 4 Weeks
+- Intern id: CITS1201
+
+---
+
+1. Introduction
+
+WiFi networks are commonly used for internet connectivity in homes, offices, and public places. Weak WiFi passwords can make networks vulnerable to unauthorized access and cyberattacks.
+
+The WiFi Password Security Auditor project is developed using Python programming language to analyze the security strength of WiFi passwords. The project checks password complexity and helps users create stronger passwords for better network security.
+
+This project is developed for educational and cybersecurity awareness purposes.
+
+---
+
+2. Objective
+
+The objectives of this project are:
+
+- To analyze WiFi password security
+- To improve cybersecurity awareness
+- To understand password protection concepts
+- To learn Python string handling techniques
+- To encourage secure network practices
+
+---
+
+3. Technologies Used
+
+Technology| Purpose
+Python| Programming Language
+VS Code / Pydroid 3| Code Editor
+GitHub| Project Hosting
+
+---
+
+4. Working Process
+
+The project works in the following steps:
+
+1. The user enters a WiFi password.
+2. The program checks password length.
+3. It verifies uppercase and lowercase letters.
+4. It checks numbers and special characters.
+5. Based on the checks, the program determines password strength.
+6. The result is displayed and stored in an output file.
+
+---
+
+5. Source Code
+
+def check_wifi_password(password):
+
+    score = 0
+
+    if len(password) >= 8:
+        score += 1
+
+    if any(char.isupper() for char in password):
+        score += 1
+
+    if any(char.islower() for char in password):
+        score += 1
+
+    if any(char.isdigit() for char in password):
+        score += 1
+
+    special_chars = "!@#$%^&*()"
+
+    if any(char in special_chars for char in password):
+        score += 1
+
+    if score == 5:
+        return "Strong WiFi Password"
+
+    elif score >= 3:
+        return "Medium WiFi Password"
+
+    else:
+        return "Weak WiFi Password"
+
+---
+
+6. Output
+
+Example Input:
+
+Pawan@1234
+
+Example Output:
+
+Strong WiFi Password
+
+---
+
+7. Advantages
+
+- Improves network security awareness
+- Helps users create stronger passwords
+- Beginner-friendly Python project
+- Demonstrates cybersecurity concepts
+- Useful for educational learning
+
+---
+
+8. Limitations
+
+- Performs only basic password analysis
+- Does not connect to real WiFi networks
+- Advanced network auditing is not included
+- Educational simulation only
+
+---
+
+9. Conclusion
+
+The WiFi Password Security Auditor project successfully analyzes WiFi password strength using Python. It helps users understand the importance of strong passwords and secure network practices.
+
+This project is useful for educational and cybersecurity awareness purposes.
+
+---
+
+10. Disclaimer
+
+This project is created strictly for:
+
+- Educational Purposes
+- Cybersecurity Awareness
+- Ethical Learning
+
+---
+
+THANK YOU
